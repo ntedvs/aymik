@@ -1,0 +1,10 @@
+{
+  "name": "aymik",
+  "version": "0.1.0",
+  "description": "Truly dynamic web pages",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "ollama": "^0.5.16"
+  }
+}
